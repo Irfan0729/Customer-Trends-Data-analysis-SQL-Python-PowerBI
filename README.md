@@ -2,7 +2,13 @@
 🛍️ Customer Shopping Behavior Analysis
 End-to-End Data Analytics Project | Python • SQL • Power BI
 
-!Python !SQL !Power BI !Jupyter !Status
+!Python !SQL !Power BI !Jupyter 
+
+## 📊 Project Dashboard
+
+Here is a preview of my Customer Shopping Behavior Analysis project.
+
+![Customer Behavior Dashboard](Screenshot 2026-12-10 001814)
 
 📌 Project Overview
 
