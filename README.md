@@ -8,7 +8,7 @@ End-to-End Data Analytics Project | Python • SQL • Power BI
 
 Here is a preview of my Customer Shopping Behavior Analysis project.
 
-![Customer Behavior Dashboard](Screenshot 2026-12-10 001814)
+![Customer Behavior Dashboard]( Screenshot 2026-12-10 001814 )
 
 📌 Project Overview
 
