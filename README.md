@@ -347,9 +347,5 @@ Your support and feedback are appreciated!
 
 📬 Connect With Me
 
-Amlan Mohanty
-
-GitHub: @amlanmohanty1
-LinkedIn: Add Your LinkedIn Profile
-
 Built with Python, SQL, and Power BI | Turning Customer Data into Business Insights.
+
